@@ -1,0 +1,32 @@
+{
+  "name": "ai-test-generator",
+  "version": "1.0.0",
+  "description": "Multi-agent AI-powered Playwright test generation and self-healing automation framework prototype",
+  "main": "index.js",
+  "scripts": {
+    "generate": "node index.js",
+    "orchestrate": "node orchestrator.js",
+    "start": "node index.js && node orchestrator.js",
+    "test:generated": "npx playwright test tests/generated-test.spec.js",
+    "test:healed": "npx playwright test tests/healed-generated-test.spec.js"
+  },
+  "keywords": [
+    "ai",
+    "automation",
+    "playwright",
+    "testing",
+    "multi-agent",
+    "self-healing",
+    "qa",
+    "framework"
+  ],
+  "author": "Kamal Kumar Natha",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "openai": "^6.32.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2"
+  }
+}

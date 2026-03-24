@@ -1,0 +1,8 @@
+node_modules/
+.env
+playwright-report/
+test-results/
+outputs/*.json
+tests/generated-test.spec.js
+tests/healed-generated-test.spec.js
+tests/generated-test.spec.backup.js
